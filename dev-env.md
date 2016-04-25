@@ -1,3 +1,7 @@
+# deb packages 
+
+```sudo apt-get install software-properties-common default-jdk curl postgresql-9.3 libpq-dev nodejs chromium-chromedriver sphinxsearch```
+
 # Rvm / Ruby / GF gems
 
 # Postgresql
